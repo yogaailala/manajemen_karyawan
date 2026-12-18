@@ -45,9 +45,9 @@ CREATE TABLE `karyawan` (
 
 INSERT INTO `karyawan` (`id_karyawan`, `nip`, `nama`, `jabatan`, `departemen`, `email`, `no_hp`, `foto`, `created_at`) VALUES
 (1, 'M.40802.032', 'Yoga Ailala', 'IT Manager', 'IT', 'yogaweblog@gmail.com', '081333663383', 'emp_6b2507fd05c18.jpg', '2026-12-18 10:16:29'),
-(2, 'M.40908.038', 'Muhammad Zulfikar', 'IT Staff', 'IT', 'ikang@gmail.com', '087782821005', 'emp_6b25230b259b5.jpg', '2026-12-18 10:21:21'),
-(3, 'M.70608.017', 'Daru Witanto', 'HRD', 'HRD', 'daruwitanto@gmail.com', '081294335544', 'emp_6b252317bd339.jpg', '2026-12-18 10:23:34'),
-(4, 'M.31104.081', 'Alvin Hadiansyah', 'UKK', 'Operasional', 'alvinhadiansyah@gmail.com', '087700197042', 'emp_6b252321bc94d.jpg', '2026-12-18 11:13:27');
+(2, 'M.40908.038', 'Muhammad Zulfikar', 'IT Staff', 'IT', 'ikang@gmail.com', '087782821155', 'emp_6b25230b259b5.jpg', '2026-12-18 10:21:21'),
+(3, 'M.70608.017', 'Daru Witanto', 'HRD', 'HRD', 'daruwitanto@gmail.com', '081244335544', 'emp_6b252317bd339.jpg', '2026-12-18 10:23:34'),
+(4, 'M.31104.081', 'Alvin Hadiansyah', 'UKK', 'Operasional', 'alvinhadiansyah@gmail.com', '087700110044', 'emp_6b252321bc94d.jpg', '2026-12-18 11:13:27');
 
 -- --------------------------------------------------------
 
